@@ -1,4 +1,4 @@
-# IMU orientation with an EKF on an ESP32
+# 9-axis IMU orientation estimation using EKF on an ESP32
 
 An ESP32 sketch reads an ICM-20948 (accelerometer, gyroscope, magnetometer),
 estimates the orientation of the sensor with an extended Kalman filter, and
